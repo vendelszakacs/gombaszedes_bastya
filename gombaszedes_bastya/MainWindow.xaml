@@ -1,0 +1,24 @@
+﻿<Window x:Class="GombaszedesBastya.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gombaszedés - Bástya" Height="600" Width="600">
+	<Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<StackPanel Orientation="Horizontal" Margin="10" Grid.Row="0" HorizontalAlignment="Center">
+			<Button x:Name="NewGameButton" Content="Új játék" Margin="5" Padding="10,5"
+                    Click="NewGameButton_Click"/>
+			<TextBlock x:Name="StatusText" Margin="10,0" VerticalAlignment="Center"
+                       FontWeight="Bold" />
+		</StackPanel>
+
+		<Grid x:Name="BoardGrid" Grid.Row="1" Margin="10"/>
+
+		<Image x:Name="FeedbackImage" Grid.Row="2" Height="64" Margin="10"
+               HorizontalAlignment="Center" />
+	</Grid>
+</Window>
